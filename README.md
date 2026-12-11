@@ -4,6 +4,17 @@ Prompt engineering for extracting the permissions, conditions and limitations of
 open-source software licenses with an LLM, evaluated against the choosealicense.com
 gold labels.
 
+**Course:** SEN4029 Mastering Prompt Engineering for Generative AI, Bahçeşehir University (Fall 2026)
+**Report:** [report/SEN4029_Project_Report_LicenseLens.pdf](report/SEN4029_Project_Report_LicenseLens.pdf)
+
+## Team
+
+| Member | Student ID | Main responsibilities |
+|---|---|---|
+| Jawad Alatassi | 2267731 | Project design, evaluation pipeline, GitHub repository, final report editing |
+| Lamine Wassim Bennouar | 2280084 | Data collection and gold labels, counterfactual documents, scoring, results tables and chart |
+| Amani Atmani | 2285297 | Prompt design (P1–P4), manual P1 mapping and P4 evidence review, literature review and references |
+
 ## Folder structure
 
 ```

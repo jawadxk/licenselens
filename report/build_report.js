@@ -1,4 +1,4 @@
-// Builds SEN4029_Project_Report_Jawad_Alatassi.docx (A4, Times New Roman 12 pt, 1.5 line spacing).
+// Builds SEN4029_Project_Report_LicenseLens.docx (A4, Times New Roman 12 pt, 1.5 line spacing).
 const fs = require("fs");
 const path = require("path");
 const {
@@ -100,8 +100,10 @@ const body = [
     children: [new TextRun({ text: "LicenseLens: Prompt Engineering for Extracting Rights and Obligations from Open-Source Software Licenses", bold: true, size: 30 })] }),
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 40, line: 276 },
     children: [new TextRun({ text: "SEN4029 Mastering Prompt Engineering for Generative AI – Term Project Report", size: 24 })] }),
+  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 40, line: 276 },
+    children: [new TextRun({ text: "Jawad Alatassi (2267731) · Lamine Wassim Bennouar (2280084) · Amani Atmani (2285297)", size: 24 })] }),
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 240, line: 276 },
-    children: [new TextRun({ text: "Jawad Alatassi (2267731) · Bahçeşehir University · December 2026", size: 24 })] }),
+    children: [new TextRun({ text: "Bahçeşehir University · December 2026 · github.com/jawadxk/licenselens", size: 24 })] }),
 
   H("1. Introduction"),
   P("Almost every modern application is assembled from open-source components, and each component comes with a license that grants rights and imposes obligations: keep the copyright notice, mark your changes, publish your source code, or release modifications under the same license. Developers rarely read these texts in full. They range from 117 words (ISC) to more than 5,600 words (GPL-3.0), and misreading one can create a real compliance problem, such as shipping a modified GPL library without its source code."),
@@ -109,7 +111,7 @@ const body = [
 
   H("2. Project Description"),
   P("LicenseLens is a small document-analysis pipeline. A license text is inserted into a prompt, the LLM returns the license’s properties as labels (and, in the last strategy, a supporting quote for each label), and a script scores the answer against gold labels. The labels come from a fixed taxonomy of 17 tags in three categories: 5 permissions (e.g. `commercial-use`, `patent-use`), 8 conditions (e.g. `disclose-source`, `same-license`) and 4 limitations (e.g. `warranty`, `liability`)."),
-  P("The project has two tasks: (a) **extraction** on eight real licenses, and (b) a **robustness test** on two licenses that were deliberately modified while keeping their familiar titles (“MIT License” and “zlib License”). All prompts, raw outputs, gold labels and scripts are kept in the project folder, so every number in this report can be regenerated with one command."),
+  P("The project has two tasks: (a) **extraction** on eight real licenses, and (b) a **robustness test** on two licenses that were deliberately modified while keeping their familiar titles (“MIT License” and “zlib License”). All prompts, raw outputs, gold labels and scripts are kept in the project folder, so every number in this report can be regenerated with one command. The complete project is public at https://github.com/jawadxk/licenselens."),
 
   H("3. Data / Document Description"),
   P("The documents come from the open-source **choosealicense.com** repository maintained by GitHub [1] (commit 123b52f, 4 December 2026). Each file contains the full license text and YAML metadata listing its permissions, conditions and limitations. The text was given to the model; the metadata was kept separately as the ground truth and was never shown to the model. Eight licenses were chosen to cover permissive, weak-copyleft and strong-copyleft licenses as well as very short and very long texts (Table 1)."),
@@ -167,7 +169,7 @@ const body = [
   P("Two design choices matter for the evaluation. First, the instruction to follow the text rather than memory appears only in P4, so the robustness test can show whether it is needed. Second, from P2 onwards the answer format is fixed: a JSON schema makes answers comparable across documents and checkable by a program."),
 
   H("6. Tools and Models"),
-  P("**LLM:** Claude Opus 5.5 by Anthropic (model ID `claude-opus-5-5`), used through the Claude app in December 2026 with default settings and one run per prompt. **Programming:** Python 3 with four scripts: `build_prompts.py` (renders the 40 prompts), `run_experiments.py` (re-runs them through the Anthropic API or any OpenAI-compatible API, including local open-source models served by Ollama), `evaluate.py` (scoring and evidence check) and `make_chart.py` (Figure 1, matplotlib). **Data access:** Git, to download the license files and metadata from GitHub."),
+  P("**LLM:** Claude Opus 5.5 by Anthropic (model ID `claude-opus-5-5`), used through the Claude app in December 2026 with default settings and one run per prompt. **Programming:** Python 3 with four scripts: `build_prompts.py` (renders the 40 prompts), `run_experiments.py` (re-runs them through the Anthropic API or any OpenAI-compatible API, including local open-source models served by Ollama), `evaluate.py` (scoring and evidence check) and `make_chart.py` (Figure 1, matplotlib). **Data access and version control:** Git and GitHub; the code, data, prompts and outputs are published at https://github.com/jawadxk/licenselens."),
 
   H("7. Results and Discussion"),
   P("Table 2 summarises the scores on the eight real licenses (67 gold labels) and the two counterfactual documents. Figure 1 shows where the errors came from and how long the answers were."),
@@ -191,6 +193,9 @@ const body = [
   P("This project showed that, for extracting obligations from software licenses, the biggest gain comes from basic structure: a role, precise tag definitions, delimiters and a fixed output schema raised F1 from 0.928 to 0.993 and made every answer machine-readable. A few-shot example added nothing measurable for a strong model. Grounded chain-of-thought with evidence and a self-check reached a perfect score, fixed the one definitional error, and made every decision traceable to a verbatim quote, at the cost of answers about 18 times longer. Critical evaluation exposed issues that headline scores hide: quotes that are verbatim yet only indirectly relevant, and gold labels that are inferences rather than statements."),
   P("Future improvements: (1) repeat the experiment with smaller open-source models (e.g. Llama or Qwen through Ollama) and several runs per prompt to measure variance; (2) extend the dataset to AGPL, LGPL, EPL and Creative Commons licenses and to real LICENSE files scanned from project dependencies; (3) add a compliance question-answering task (“Can I ship this library in a closed-source app?”); (4) split long licenses into chunks with retrieval (RAG); and (5) use a second LLM as a judge of evidence relevance, calibrated against human ratings."),
 
+  new Paragraph({ spacing: { before: 200, after: 80, line: 276 }, keepNext: true, children: [new TextRun({ text: "Team Contributions", bold: true, size: 26 })] }),
+  P("**Jawad Alatassi:** project idea and design, evaluation pipeline (`common.py`, `evaluate.py`, `run_experiments.py`), GitHub repository, final report editing. **Lamine Wassim Bennouar:** data collection and gold labels, counterfactual documents, scoring runs, results tables and chart (Sections 3 and 7). **Amani Atmani:** prompt design for P1–P4, manual mapping of P1 answers and review of P4 evidence, literature review and references (Sections 1, 5 and 9). All members ran experiments, reviewed the outputs and approved the final report."),
+
   H("9. References"),
   ...[
     "[1] GitHub, “choosealicense.com” repository: license texts and metadata. https://github.com/github/choosealicense.com (commit 123b52f, accessed 11 December 2026).",
@@ -206,7 +211,7 @@ const body = [
 ];
 
 const doc = new Document({
-  creator: "Jawad Alatassi",
+  creator: "Jawad Alatassi, Lamine Wassim Bennouar, Amani Atmani",
   title: "LicenseLens: Prompt Engineering for Software License Analysis",
   styles: {
     default: { document: { run: { font: FONT, size: 24 } } },
@@ -228,7 +233,7 @@ const doc = new Document({
 });
 
 Packer.toBuffer(doc).then((buf) => {
-  const out = path.join(__dirname, "SEN4029_Project_Report_Jawad_Alatassi.docx");
+  const out = path.join(__dirname, "SEN4029_Project_Report_LicenseLens.docx");
   fs.writeFileSync(out, buf);
   console.log("wrote", out);
 });
