@@ -1,0 +1,22 @@
+PERMISSIONS (what the license allows)
+- commercial-use: the software and derivatives may be used for commercial purposes
+- modifications: the software may be modified
+- distribution: the software may be distributed
+- private-use: the software may be used and modified in private
+- patent-use: the license gives an express grant of patent rights from contributors
+
+CONDITIONS (what the licensee must do)
+- include-copyright: a copy of the license and copyright notice must be included with the software
+- include-copyright--source: as include-copyright, but required only for source form, not for binaries
+- document-changes: changes made to the software must be documented
+- disclose-source: source code must be made available when the software is distributed
+- network-use-disclose: users who interact with the software over a network have the right to receive its source code
+- same-license: modifications must be released under the same (or a similar) license when distributed
+- same-license--file: modifications of existing files must be released under the same license when distributed
+- same-license--library: as same-license, but may not apply to works that only use the software as a library
+
+LIMITATIONS (what the license does not provide)
+- trademark-use: the license explicitly states that it does NOT grant trademark rights
+- liability: the license includes a limitation of liability
+- patent-use: the license explicitly states that it does NOT grant any patent rights
+- warranty: the license explicitly states that it provides NO warranty

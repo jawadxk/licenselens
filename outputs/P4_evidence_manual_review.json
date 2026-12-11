@@ -1,0 +1,18 @@
+{
+  "_note": "Manual review of P4 evidence quotes. A quote is 'indirect' when it is verbatim but does not state the tagged property itself, so the tag is inferred from a broad grant (e.g. 'use' implies private use). All other quotes state the property directly.",
+  "indirect": [
+    ["bsd-3-clause", "permissions/commercial-use"],
+    ["apache-2.0", "permissions/commercial-use"],
+    ["mpl-2.0", "permissions/commercial-use"],
+    ["bsl-1.0", "permissions/commercial-use"],
+    ["mit", "permissions/private-use"],
+    ["bsd-3-clause", "permissions/private-use"],
+    ["apache-2.0", "permissions/private-use"],
+    ["mpl-2.0", "permissions/private-use"],
+    ["unlicense", "permissions/private-use"],
+    ["bsl-1.0", "permissions/private-use"],
+    ["zlib", "permissions/private-use"],
+    ["mit-modified", "permissions/private-use"],
+    ["zlib-modified", "permissions/private-use"]
+  ]
+}

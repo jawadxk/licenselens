@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+outputs_rerun/
+node_modules/
+.env

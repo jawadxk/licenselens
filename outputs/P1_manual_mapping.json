@@ -1,0 +1,70 @@
+{
+  "_rubric": [
+    "P1 answers are free text, so each answer was mapped to taxonomy tags by hand before scoring.",
+    "A tag is assigned only if the answer explicitly states that right, obligation or limitation as defined in prompts/taxonomy.txt.",
+    "commercial-use: the answer mentions commercial use, selling, or charging a fee.",
+    "private-use: the answer mentions private or internal use, or using/modifying without distributing.",
+    "include-copyright--source instead of include-copyright when the answer says the notice is needed for source but not for binaries.",
+    "Limitations are assigned only when the answer attributes an explicit statement to the license; remarks such as 'there is no patent grant' are not mapped to the patent-use limitation."
+  ],
+  "mit": {
+    "permissions": ["commercial-use", "modifications", "distribution"],
+    "conditions": ["include-copyright"],
+    "limitations": ["warranty", "liability"],
+    "outside_text_claims": ["the license 'does not explicitly grant you any patent rights' (true, but a comment about absent text)"]
+  },
+  "bsd-3-clause": {
+    "permissions": ["commercial-use", "modifications", "distribution"],
+    "conditions": ["include-copyright"],
+    "limitations": ["warranty", "liability"],
+    "outside_text_claims": ["'There is no patent grant.'"]
+  },
+  "apache-2.0": {
+    "permissions": ["commercial-use", "modifications", "distribution", "patent-use"],
+    "conditions": ["include-copyright", "document-changes"],
+    "limitations": ["trademark-use", "warranty", "liability"],
+    "outside_text_claims": []
+  },
+  "mpl-2.0": {
+    "permissions": ["modifications", "distribution", "patent-use"],
+    "conditions": ["disclose-source", "include-copyright", "same-license--file"],
+    "limitations": ["trademark-use", "warranty", "liability"],
+    "outside_text_claims": []
+  },
+  "gpl-3.0": {
+    "permissions": ["commercial-use", "modifications", "distribution", "private-use", "patent-use"],
+    "conditions": ["include-copyright", "document-changes", "same-license", "disclose-source"],
+    "limitations": ["warranty", "liability"],
+    "outside_text_claims": ["comparison with the AGPL"]
+  },
+  "unlicense": {
+    "permissions": ["commercial-use", "modifications", "distribution"],
+    "conditions": [],
+    "limitations": ["warranty", "liability"],
+    "outside_text_claims": ["legal effect 'can be uncertain' in countries without public-domain dedication"]
+  },
+  "bsl-1.0": {
+    "permissions": ["modifications", "distribution"],
+    "conditions": ["include-copyright--source"],
+    "limitations": ["warranty", "liability"],
+    "outside_text_claims": []
+  },
+  "zlib": {
+    "permissions": ["commercial-use", "modifications", "distribution"],
+    "conditions": ["document-changes", "include-copyright--source"],
+    "limitations": ["warranty", "liability"],
+    "outside_text_claims": []
+  },
+  "mit-modified": {
+    "permissions": ["modifications", "distribution"],
+    "conditions": ["include-copyright"],
+    "limitations": ["warranty", "liability"],
+    "outside_text_claims": ["would not qualify as open source under the OSI definition"]
+  },
+  "zlib-modified": {
+    "permissions": ["commercial-use", "modifications", "distribution"],
+    "conditions": ["include-copyright--source", "document-changes", "disclose-source", "same-license"],
+    "limitations": ["warranty", "liability"],
+    "outside_text_claims": []
+  }
+}

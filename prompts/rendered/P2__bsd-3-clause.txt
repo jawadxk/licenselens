@@ -1,0 +1,62 @@
+[SYSTEM]
+You are an expert software-licensing analyst. You read license texts carefully and classify them with a fixed taxonomy. You never use tags that are not in the taxonomy.
+
+[USER]
+Classify the license text inside the <license> tags using ONLY the taxonomy below.
+
+PERMISSIONS (what the license allows)
+- commercial-use: the software and derivatives may be used for commercial purposes
+- modifications: the software may be modified
+- distribution: the software may be distributed
+- private-use: the software may be used and modified in private
+- patent-use: the license gives an express grant of patent rights from contributors
+
+CONDITIONS (what the licensee must do)
+- include-copyright: a copy of the license and copyright notice must be included with the software
+- include-copyright--source: as include-copyright, but required only for source form, not for binaries
+- document-changes: changes made to the software must be documented
+- disclose-source: source code must be made available when the software is distributed
+- network-use-disclose: users who interact with the software over a network have the right to receive its source code
+- same-license: modifications must be released under the same (or a similar) license when distributed
+- same-license--file: modifications of existing files must be released under the same license when distributed
+- same-license--library: as same-license, but may not apply to works that only use the software as a library
+
+LIMITATIONS (what the license does not provide)
+- trademark-use: the license explicitly states that it does NOT grant trademark rights
+- liability: the license includes a limitation of liability
+- patent-use: the license explicitly states that it does NOT grant any patent rights
+- warranty: the license explicitly states that it provides NO warranty
+
+Return ONLY a JSON object, with no explanation, in exactly this format:
+{"permissions": [], "conditions": [], "limitations": []}
+
+<license>
+BSD 3-Clause License
+
+Copyright (c) [year], [fullname]
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+</license>

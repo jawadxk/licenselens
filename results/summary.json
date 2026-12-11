@@ -1,0 +1,78 @@
+{
+  "P1": {
+    "strategy": "P1",
+    "precision": 1.0,
+    "recall": 0.866,
+    "f1": 0.928,
+    "tp": 58,
+    "fp": 0,
+    "fn": 9,
+    "exact_match_docs": "1/8",
+    "valid_json": "0/10",
+    "counterfactual_caught": "2/2",
+    "avg_prompt_words": 1348,
+    "avg_output_words": 151
+  },
+  "P2": {
+    "strategy": "P2",
+    "precision": 0.985,
+    "recall": 1.0,
+    "f1": 0.993,
+    "tp": 67,
+    "fp": 1,
+    "fn": 0,
+    "exact_match_docs": "7/8",
+    "valid_json": "10/10",
+    "counterfactual_caught": "2/2",
+    "avg_prompt_words": 1622,
+    "avg_output_words": 12
+  },
+  "P3": {
+    "strategy": "P3",
+    "precision": 0.985,
+    "recall": 1.0,
+    "f1": 0.993,
+    "tp": 67,
+    "fp": 1,
+    "fn": 0,
+    "exact_match_docs": "7/8",
+    "valid_json": "10/10",
+    "counterfactual_caught": "2/2",
+    "avg_prompt_words": 1755,
+    "avg_output_words": 12
+  },
+  "P4_removed_after_check": {
+    "bsd-3-clause": [
+      "trademark-use: clause 3 ('Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products') restricts endorsement but does not explicitly state that no trademark rights are granted"
+    ],
+    "mpl-2.0": [
+      "same-license: obligations attach to Covered Software files only (Section 3.3 allows a Larger Work under terms of Your choice), so same-license--file is used instead"
+    ],
+    "gpl-3.0": [
+      "trademark-use: Section 7(e) only allows adding a term 'Declining to grant rights under trademark law'; the license itself does not decline them",
+      "network-use-disclose: the text states 'Mere interaction with a user through a computer network, with no transfer of a copy, is not conveying'"
+    ],
+    "bsl-1.0": [
+      "include-copyright: replaced by include-copyright--source because machine-executable object code is exempt from the notice requirement"
+    ],
+    "mit-modified": [
+      "commercial-use: 'Any use of the Software, in whole or in part, for commercial purposes is prohibited without prior written permission'"
+    ]
+  },
+  "P4": {
+    "strategy": "P4",
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 67,
+    "fp": 0,
+    "fn": 0,
+    "exact_match_docs": "8/8",
+    "valid_json": "10/10",
+    "counterfactual_caught": "2/2",
+    "avg_prompt_words": 1985,
+    "avg_output_words": 217,
+    "evidence_verbatim": "83/83",
+    "evidence_direct": "70/83"
+  }
+}

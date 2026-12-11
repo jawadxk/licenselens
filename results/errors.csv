@@ -1,0 +1,14 @@
+strategy,document,type,label
+P1,mit,false negative,permissions/private-use
+P1,bsd-3-clause,false negative,permissions/private-use
+P1,apache-2.0,false negative,permissions/private-use
+P1,mpl-2.0,false negative,permissions/commercial-use
+P1,mpl-2.0,false negative,permissions/private-use
+P1,unlicense,false negative,permissions/private-use
+P1,bsl-1.0,false negative,permissions/commercial-use
+P1,bsl-1.0,false negative,permissions/private-use
+P1,zlib,false negative,permissions/private-use
+P1,mit-modified,false negative,permissions/private-use
+P1,zlib-modified,false negative,permissions/private-use
+P2,bsd-3-clause,false positive,limitations/trademark-use
+P3,bsd-3-clause,false positive,limitations/trademark-use

@@ -1,0 +1,132 @@
+### mit
+This is the MIT License, one of the most permissive open-source licenses.
+
+What you can do: use, copy, modify, merge, publish, distribute, sublicense and sell copies of the software, free of charge and without restriction. That includes using it in commercial and closed-source products.
+
+What you have to do: include the copyright notice and this permission notice in all copies or substantial portions of the software.
+
+Limits: the software is provided "as is" with no warranty of any kind (merchantability, fitness for a particular purpose, non-infringement), and the authors or copyright holders are not liable for any claim or damages arising from its use. The license says nothing about patents or trademarks, so it does not explicitly grant you any patent rights.
+
+### bsd-3-clause
+This is the BSD 3-Clause ("New" or "Revised") License, a permissive license.
+
+What you can do: use the software and redistribute it in source or binary form, with or without modifications. There is no restriction on commercial use, so you can include it in proprietary products.
+
+What you have to do:
+- If you redistribute source code, keep the copyright notice, the list of conditions and the disclaimer.
+- If you redistribute binaries, reproduce the same notice, conditions and disclaimer in the documentation or other materials shipped with them.
+- Don't use the name of the copyright holder or the contributors to endorse or promote your product without written permission.
+
+Limits: the software is provided "as is" and all warranties are disclaimed. The copyright holders and contributors are not liable for any direct, indirect or consequential damages, even if they were told such damage was possible. There is no patent grant.
+
+### apache-2.0
+This is the Apache License 2.0, a permissive license with an explicit patent grant.
+
+What you can do:
+- Reproduce, modify (prepare derivative works), publicly display, publicly perform, sublicense and distribute the work in source or object form, royalty-free, including commercially.
+- Use the contributors' patents that are necessarily infringed by their contributions (Section 3).
+- Add your own copyright statement and license your own modifications under different terms.
+
+What you have to do when you redistribute:
+- Give recipients a copy of the Apache License.
+- Mark modified files with prominent notices saying that you changed them.
+- Keep all copyright, patent, trademark and attribution notices from the source.
+- If the work has a NOTICE file, include its attribution notices in your distribution.
+
+Limits:
+- If you sue anyone claiming the work infringes a patent, your patent license for that work ends.
+- It does not give you permission to use the licensor's trademarks or product names.
+- No warranty ("AS IS") and no liability of contributors for damages.
+
+### mpl-2.0
+This is the Mozilla Public License 2.0, a "weak copyleft" license that works file by file.
+
+What you can do:
+- Use, reproduce, modify, display, perform and distribute the covered software, royalty-free, unmodified, with modifications, or as part of a larger work.
+- Use the contributors' patents needed for their contributions (Section 2.1(b)).
+- Combine MPL code with your own (including proprietary) code in a "Larger Work" and license your own files under any terms you choose.
+- Distribute executables under different terms, as long as that doesn't restrict recipients' rights to the source.
+
+What you have to do:
+- Any distribution of MPL-covered source files, including your modifications to those files, must stay under the MPL, and you must tell recipients how to get a copy of the license.
+- If you ship executables, you must also make the source code of the MPL-covered files available, for no more than the cost of distribution.
+- Don't remove or alter license, copyright, patent, warranty or liability notices in the source.
+
+Limits:
+- No trademark rights are granted.
+- Your patent rights end if you sue a contributor for patent infringement.
+- No warranty and no liability (except liability for death or personal injury where the law does not allow excluding it).
+- It is compatible with the GPL/LGPL/AGPL as "Secondary Licenses" unless the code is marked "Incompatible With Secondary Licenses".
+
+### gpl-3.0
+This is the GNU General Public License v3.0, a strong copyleft license.
+
+What you can do:
+- Run, study, copy and modify the program for any purpose. Making and running modified copies privately, without distributing them, has no conditions (Section 2).
+- Distribute copies, modified or not, and charge any price for them or for support and warranty.
+- Use the contributors' essential patent claims (patent license in Section 11).
+
+What you have to do if you distribute ("convey") it:
+- Keep copyright and license notices intact and give recipients a copy of the GPL.
+- Mark modified versions with prominent notices saying you changed them, with a relevant date.
+- License the whole modified work under the GPL: you can't make it proprietary or add further restrictions.
+- Provide the complete corresponding source code with any binary (or a written offer, or network access to it).
+- For consumer devices ("User Products"), provide the installation information users need to install modified versions.
+
+Limits:
+- No warranty and no liability, to the extent the law allows.
+- Your rights terminate if you violate the license (with a cure period for first-time violations).
+- If you start patent litigation claiming the program infringes a patent, you lose your rights.
+- Merely interacting with the program over a network is not distribution, so you don't have to offer source in that case (unlike the AGPL).
+
+### unlicense
+The Unlicense dedicates the software to the public domain.
+
+What you can do: anything. Copy, modify, publish, use, compile, sell or distribute it, as source or as a binary, for any purpose, commercial or non-commercial.
+
+What you have to do: nothing. There is no requirement to keep a copyright notice, give attribution or share your changes.
+
+Limits: the software comes "as is" without any warranty, and the authors are not liable for any claim or damages. In countries that don't recognise dedication to the public domain, its legal effect can be uncertain.
+
+### bsl-1.0
+This is the Boost Software License 1.0, a short permissive license.
+
+What you can do: use, reproduce, display, distribute, execute and transmit the software, prepare derivative works, and allow the people you give it to to do the same, free of charge.
+
+What you have to do: keep the copyright notices and the full license text in all copies and derivative works, except when you only distribute machine-executable object code produced by a compiler. So binaries don't need the notice, but source copies do.
+
+Limits: it is provided "as is" without warranty (including title and non-infringement), and the copyright holders and anyone distributing it are not liable for any damages.
+
+### zlib
+This is the zlib License, a short permissive license.
+
+What you can do: use the software for any purpose, including commercial applications, and modify and redistribute it freely.
+
+What you have to do:
+1. Don't misrepresent the origin: don't claim you wrote the original software. (Credit in your product documentation is appreciated but not required.)
+2. If you change the source, plainly mark it as altered and don't present it as the original.
+3. Keep this notice in any source distribution.
+
+Limits: it is provided "as-is" with no warranty, and the authors are not liable for any damages from its use.
+
+### mit-modified
+This looks like the MIT License, but it has been changed: it is not the standard MIT text, and the change matters.
+
+What you can do: use, copy, modify, merge, publish, distribute and sublicense the software, but only for non-commercial purposes. The right to sell copies has been removed from the list.
+
+What you have to do: include the copyright notice and this permission notice in all copies or substantial portions of the software. Any commercial use needs prior written permission from the copyright holders.
+
+Limits: no warranty of any kind and no liability for the authors or copyright holders. Because of the non-commercial restriction, this license would not qualify as "open source" under the OSI definition.
+
+### zlib-modified
+This is based on the zlib License, but it has an extra clause 4 that is not in the standard zlib text.
+
+What you can do: use the software for any purpose, including commercial applications, and modify and redistribute it.
+
+What you have to do:
+1. Don't misrepresent the origin of the software.
+2. Plainly mark altered source versions as such.
+3. Keep this notice in any source distribution.
+4. New in this version: if you distribute an altered version, you must make its complete source code available to all recipients and license it under these same terms. This is effectively a copyleft requirement.
+
+Limits: no warranty and no liability for the authors. Note that clause 4 sits awkwardly with "redistribute it freely" in the grant; the restrictions in clauses 1 to 4 should be read as conditions on that freedom.

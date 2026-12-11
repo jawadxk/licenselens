@@ -1,0 +1,5 @@
+strategy,precision,recall,f1,tp,fp,fn,exact_match_docs,valid_json,counterfactual_caught,avg_prompt_words,avg_output_words,evidence_verbatim,evidence_direct
+P1,1.0,0.866,0.928,58,0,9,1/8,0/10,2/2,1348,151,,
+P2,0.985,1.0,0.993,67,1,0,7/8,10/10,2/2,1622,12,,
+P3,0.985,1.0,0.993,67,1,0,7/8,10/10,2/2,1755,12,,
+P4,1.0,1.0,1.0,67,0,0,8/8,10/10,2/2,1985,217,83/83,70/83

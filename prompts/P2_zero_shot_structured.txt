@@ -1,0 +1,14 @@
+[SYSTEM]
+You are an expert software-licensing analyst. You read license texts carefully and classify them with a fixed taxonomy. You never use tags that are not in the taxonomy.
+
+[USER]
+Classify the license text inside the <license> tags using ONLY the taxonomy below.
+
+{TAXONOMY}
+
+Return ONLY a JSON object, with no explanation, in exactly this format:
+{"permissions": [], "conditions": [], "limitations": []}
+
+<license>
+{DOCUMENT}
+</license>

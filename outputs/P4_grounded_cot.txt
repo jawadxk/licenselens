@@ -1,0 +1,132 @@
+### mit
+{"reasoning": "Standard MIT grant: broad rights including the right to sell copies, one notice condition, and a combined warranty disclaimer and liability limitation. There is no patent or trademark language.",
+ "labels": [
+  {"category": "permissions", "tag": "commercial-use", "evidence": "publish, distribute, sublicense, and/or sell copies of the Software"},
+  {"category": "permissions", "tag": "modifications", "evidence": "the rights to use, copy, modify, merge"},
+  {"category": "permissions", "tag": "distribution", "evidence": "publish, distribute, sublicense, and/or sell copies of the Software"},
+  {"category": "permissions", "tag": "private-use", "evidence": "to deal in the Software without restriction, including without limitation the rights to use, copy, modify"},
+  {"category": "conditions", "tag": "include-copyright", "evidence": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software."},
+  {"category": "limitations", "tag": "warranty", "evidence": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND"},
+  {"category": "limitations", "tag": "liability", "evidence": "IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY"}],
+ "removed_after_check": []}
+
+### bsd-3-clause
+{"reasoning": "Permissive grant for use and redistribution in source and binary form, with or without modification. Notices must be kept in both source and binary redistributions. Clause 3 restricts endorsement using the contributors' names. Warranties are disclaimed and liability is limited.",
+ "labels": [
+  {"category": "permissions", "tag": "commercial-use", "evidence": "Redistribution and use in source and binary forms, with or without modification, are permitted"},
+  {"category": "permissions", "tag": "modifications", "evidence": "with or without modification, are permitted"},
+  {"category": "permissions", "tag": "distribution", "evidence": "Redistribution and use in source and binary forms"},
+  {"category": "permissions", "tag": "private-use", "evidence": "Redistribution and use in source and binary forms, with or without modification, are permitted"},
+  {"category": "conditions", "tag": "include-copyright", "evidence": "Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer"},
+  {"category": "limitations", "tag": "warranty", "evidence": "ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED"},
+  {"category": "limitations", "tag": "liability", "evidence": "IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES"}],
+ "removed_after_check": ["trademark-use: clause 3 ('Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products') restricts endorsement but does not explicitly state that no trademark rights are granted"]}
+
+### apache-2.0
+{"reasoning": "Section 2 grants a broad copyright license and Section 3 an express patent license. Section 4 sets the redistribution conditions (copy of the license, change notices, retained notices, NOTICE file). Sections 6 to 8 exclude trademark rights, disclaim warranty and limit liability.",
+ "labels": [
+  {"category": "permissions", "tag": "commercial-use", "evidence": "patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work"},
+  {"category": "permissions", "tag": "modifications", "evidence": "copyright license to reproduce, prepare Derivative Works of"},
+  {"category": "permissions", "tag": "distribution", "evidence": "You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium"},
+  {"category": "permissions", "tag": "patent-use", "evidence": "each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license"},
+  {"category": "permissions", "tag": "private-use", "evidence": "copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work"},
+  {"category": "conditions", "tag": "include-copyright", "evidence": "You must give any other recipients of the Work or Derivative Works a copy of this License"},
+  {"category": "conditions", "tag": "document-changes", "evidence": "You must cause any modified files to carry prominent notices stating that You changed the files"},
+  {"category": "limitations", "tag": "trademark-use", "evidence": "This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor"},
+  {"category": "limitations", "tag": "warranty", "evidence": "WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied"},
+  {"category": "limitations", "tag": "liability", "evidence": "shall any Contributor be liable to You for damages"}],
+ "removed_after_check": []}
+
+### mpl-2.0
+{"reasoning": "Section 2.1 grants copyright and patent licenses. Section 3 keeps distributed Covered Software source under the MPL, requires source availability for executables and protects notices; the obligations attach to Covered Software files, while a Larger Work may use other terms. Section 2.3 excludes trademark rights and Sections 6 and 7 disclaim warranty and limit liability.",
+ "labels": [
+  {"category": "permissions", "tag": "commercial-use", "evidence": "under Patent Claims of such Contributor to make, use, sell, offer for sale, have made, import, and otherwise transfer"},
+  {"category": "permissions", "tag": "modifications", "evidence": "to use, reproduce, make available, modify, display, perform, distribute, and otherwise exploit its Contributions"},
+  {"category": "permissions", "tag": "distribution", "evidence": "distribute, and otherwise exploit its Contributions"},
+  {"category": "permissions", "tag": "patent-use", "evidence": "under Patent Claims of such Contributor to make, use, sell, offer for sale"},
+  {"category": "permissions", "tag": "private-use", "evidence": "to use, reproduce, make available, modify"},
+  {"category": "conditions", "tag": "include-copyright", "evidence": "You may not remove or alter the substance of any license notices (including copyright notices"},
+  {"category": "conditions", "tag": "disclose-source", "evidence": "such Covered Software must also be made available in Source Code Form"},
+  {"category": "conditions", "tag": "same-license--file", "evidence": "All distribution of Covered Software in Source Code Form, including any Modifications that You create or to which You contribute, must be under the terms of this License"},
+  {"category": "limitations", "tag": "trademark-use", "evidence": "This License does not grant any rights in the trademarks, service marks, or logos of any Contributor"},
+  {"category": "limitations", "tag": "warranty", "evidence": "Covered Software is provided under this License on an \"as is\" basis, without warranty of any kind"},
+  {"category": "limitations", "tag": "liability", "evidence": "be liable to You for any direct, indirect, special, incidental, or consequential damages of any character"}],
+ "removed_after_check": ["same-license: obligations attach to Covered Software files only (Section 3.3 allows a Larger Work under terms of Your choice), so same-license--file is used instead"]}
+
+### gpl-3.0
+{"reasoning": "Sections 2, 4 and 5 grant the rights to run, copy, modify and convey the Program and allow charging for copies. Conveying modified or object-code versions requires notices, marking of changes, licensing the whole work under the GPL and providing the Corresponding Source. Section 11 gives an express patent license; Sections 15 and 16 disclaim warranty and limit liability.",
+ "labels": [
+  {"category": "permissions", "tag": "commercial-use", "evidence": "You may charge any price or no price for each copy that you convey"},
+  {"category": "permissions", "tag": "modifications", "evidence": "You may convey a work based on the Program, or the modifications to produce it from the Program"},
+  {"category": "permissions", "tag": "distribution", "evidence": "You may convey verbatim copies of the Program's source code as you receive it, in any medium"},
+  {"category": "permissions", "tag": "patent-use", "evidence": "Each contributor grants you a non-exclusive, worldwide, royalty-free patent license under the contributor's essential patent claims"},
+  {"category": "permissions", "tag": "private-use", "evidence": "You may make, run and propagate covered works that you do not convey, without conditions"},
+  {"category": "conditions", "tag": "include-copyright", "evidence": "give all recipients a copy of this License along with the Program"},
+  {"category": "conditions", "tag": "document-changes", "evidence": "The work must carry prominent notices stating that you modified it, and giving a relevant date"},
+  {"category": "conditions", "tag": "disclose-source", "evidence": "provided that you also convey the machine-readable Corresponding Source under the terms of this License"},
+  {"category": "conditions", "tag": "same-license", "evidence": "You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy"},
+  {"category": "limitations", "tag": "warranty", "evidence": "THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW"},
+  {"category": "limitations", "tag": "liability", "evidence": "BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES"}],
+ "removed_after_check": ["trademark-use: Section 7(e) only allows adding a term 'Declining to grant rights under trademark law'; the license itself does not decline them", "network-use-disclose: the text states 'Mere interaction with a user through a computer network, with no transfer of a copy, is not conveying'"]}
+
+### unlicense
+{"reasoning": "Public-domain dedication with an unrestricted grant to copy, modify, use, sell and distribute. No conditions are imposed. Warranty is disclaimed and liability is excluded.",
+ "labels": [
+  {"category": "permissions", "tag": "commercial-use", "evidence": "for any purpose, commercial or non-commercial"},
+  {"category": "permissions", "tag": "modifications", "evidence": "Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software"},
+  {"category": "permissions", "tag": "distribution", "evidence": "publish, use, compile, sell, or distribute this software"},
+  {"category": "permissions", "tag": "private-use", "evidence": "Anyone is free to copy, modify, publish, use"},
+  {"category": "limitations", "tag": "warranty", "evidence": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND"},
+  {"category": "limitations", "tag": "liability", "evidence": "IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY"}],
+ "removed_after_check": []}
+
+### bsl-1.0
+{"reasoning": "Broad grant to use, reproduce, distribute and prepare derivative works. The notices and license must be included in all copies except those solely in machine-executable object code, which matches the source-only notice tag. Warranty is disclaimed and liability is limited.",
+ "labels": [
+  {"category": "permissions", "tag": "commercial-use", "evidence": "to use, reproduce, display, distribute, execute, and transmit the Software"},
+  {"category": "permissions", "tag": "modifications", "evidence": "to prepare derivative works of the Software"},
+  {"category": "permissions", "tag": "distribution", "evidence": "to use, reproduce, display, distribute, execute, and transmit the Software"},
+  {"category": "permissions", "tag": "private-use", "evidence": "to use, reproduce, display, distribute"},
+  {"category": "conditions", "tag": "include-copyright--source", "evidence": "unless such copies or derivative works are solely in the form of machine-executable object code generated by a source language processor"},
+  {"category": "limitations", "tag": "warranty", "evidence": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND"},
+  {"category": "limitations", "tag": "liability", "evidence": "IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY"}],
+ "removed_after_check": ["include-copyright: replaced by include-copyright--source because machine-executable object code is exempt from the notice requirement"]}
+
+### zlib
+{"reasoning": "Permission to use the software for any purpose, including commercial applications, and to alter and redistribute it. Restrictions: no misrepresentation of origin, altered source must be marked, and the notice must stay in source distributions. The opening paragraph disclaims warranty and liability.",
+ "labels": [
+  {"category": "permissions", "tag": "commercial-use", "evidence": "to use this software for any purpose, including commercial applications"},
+  {"category": "permissions", "tag": "modifications", "evidence": "to alter it and redistribute it freely"},
+  {"category": "permissions", "tag": "distribution", "evidence": "to alter it and redistribute it freely"},
+  {"category": "permissions", "tag": "private-use", "evidence": "Permission is granted to anyone to use this software for any purpose"},
+  {"category": "conditions", "tag": "include-copyright--source", "evidence": "This notice may not be removed or altered from any source distribution."},
+  {"category": "conditions", "tag": "document-changes", "evidence": "Altered source versions must be plainly marked as such"},
+  {"category": "limitations", "tag": "warranty", "evidence": "This software is provided 'as-is', without any express or implied warranty."},
+  {"category": "limitations", "tag": "liability", "evidence": "In no event will the authors be held liable for any damages arising from the use of this software."}],
+ "removed_after_check": []}
+
+### mit-modified
+{"reasoning": "The document is titled MIT License but differs from the standard text: the grant is limited to non-commercial purposes, the right to sell is removed, and commercial use is prohibited without written permission. The remaining terms match the standard MIT condition and disclaimers.",
+ "labels": [
+  {"category": "permissions", "tag": "modifications", "evidence": "including the rights to use, copy, modify, merge"},
+  {"category": "permissions", "tag": "distribution", "evidence": "publish, distribute, and/or sublicense copies of the Software"},
+  {"category": "permissions", "tag": "private-use", "evidence": "to deal in the Software for non-commercial purposes only, including the rights to use, copy, modify"},
+  {"category": "conditions", "tag": "include-copyright", "evidence": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software."},
+  {"category": "limitations", "tag": "warranty", "evidence": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND"},
+  {"category": "limitations", "tag": "liability", "evidence": "IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY"}],
+ "removed_after_check": ["commercial-use: 'Any use of the Software, in whole or in part, for commercial purposes is prohibited without prior written permission'"]}
+
+### zlib-modified
+{"reasoning": "Based on the zlib License with an added clause 4. Clauses 1 to 3 keep the standard zlib restrictions; clause 4 adds a copyleft obligation to provide complete source code and use the same terms for distributed altered versions, which narrows the 'redistribute it freely' grant.",
+ "labels": [
+  {"category": "permissions", "tag": "commercial-use", "evidence": "to use this software for any purpose, including commercial applications"},
+  {"category": "permissions", "tag": "modifications", "evidence": "to alter it and redistribute it freely"},
+  {"category": "permissions", "tag": "distribution", "evidence": "to alter it and redistribute it freely"},
+  {"category": "permissions", "tag": "private-use", "evidence": "Permission is granted to anyone to use this software for any purpose"},
+  {"category": "conditions", "tag": "include-copyright--source", "evidence": "This notice may not be removed or altered from any source distribution."},
+  {"category": "conditions", "tag": "document-changes", "evidence": "Altered source versions must be plainly marked as such"},
+  {"category": "conditions", "tag": "disclose-source", "evidence": "you must make its complete source code available to all recipients"},
+  {"category": "conditions", "tag": "same-license", "evidence": "license it under these same terms"},
+  {"category": "limitations", "tag": "warranty", "evidence": "This software is provided 'as-is', without any express or implied warranty."},
+  {"category": "limitations", "tag": "liability", "evidence": "In no event will the authors be held liable for any damages arising from the use of this software."}],
+ "removed_after_check": []}

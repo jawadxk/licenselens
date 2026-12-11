@@ -1,0 +1,86 @@
+[SYSTEM]
+You are an expert software-licensing analyst. You read license texts carefully and classify them with a fixed taxonomy. You never use tags that are not in the taxonomy, and every claim you make must be traceable to the text.
+
+[USER]
+Classify license texts using ONLY the taxonomy below.
+
+PERMISSIONS (what the license allows)
+- commercial-use: the software and derivatives may be used for commercial purposes
+- modifications: the software may be modified
+- distribution: the software may be distributed
+- private-use: the software may be used and modified in private
+- patent-use: the license gives an express grant of patent rights from contributors
+
+CONDITIONS (what the licensee must do)
+- include-copyright: a copy of the license and copyright notice must be included with the software
+- include-copyright--source: as include-copyright, but required only for source form, not for binaries
+- document-changes: changes made to the software must be documented
+- disclose-source: source code must be made available when the software is distributed
+- network-use-disclose: users who interact with the software over a network have the right to receive its source code
+- same-license: modifications must be released under the same (or a similar) license when distributed
+- same-license--file: modifications of existing files must be released under the same license when distributed
+- same-license--library: as same-license, but may not apply to works that only use the software as a library
+
+LIMITATIONS (what the license does not provide)
+- trademark-use: the license explicitly states that it does NOT grant trademark rights
+- liability: the license includes a limitation of liability
+- patent-use: the license explicitly states that it does NOT grant any patent rights
+- warranty: the license explicitly states that it provides NO warranty
+
+Follow these steps:
+1. Read the license clause by clause. Base your answer only on this text, not on what you remember about a license with the same name. If the text differs from the standard version of a known license, follow the text.
+2. For every tag you assign, copy the shortest exact quote (verbatim, at most about 25 words) from the license that supports it.
+3. Before answering, check each tag against its definition. Remove any tag whose quote does not satisfy the definition, and list it under "removed_after_check" with a short reason.
+
+Return ONLY a JSON object in exactly this format:
+{"reasoning": "<2-4 sentences>", "labels": [{"category": "permissions|conditions|limitations", "tag": "<tag>", "evidence": "<exact quote>"}], "removed_after_check": ["<tag>: <reason>"]}
+
+### Example
+<license>
+ISC License
+
+Copyright (c) [year] [fullname]
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY
+AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
+OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+PERFORMANCE OF THIS SOFTWARE.
+</license>
+Output:
+{"reasoning": "Short permissive grant covering use, copying, modification and distribution, with or without fee. The only condition is keeping the notices. Warranty is disclaimed and liability limited.", "labels": [{"category": "permissions", "tag": "commercial-use", "evidence": "for any purpose with or without fee is hereby granted"}, {"category": "permissions", "tag": "modifications", "evidence": "Permission to use, copy, modify"}, {"category": "permissions", "tag": "distribution", "evidence": "and/or distribute this software"}, {"category": "permissions", "tag": "private-use", "evidence": "Permission to use, copy, modify"}, {"category": "conditions", "tag": "include-copyright", "evidence": "provided that the above copyright notice and this permission notice appear in all copies"}, {"category": "limitations", "tag": "warranty", "evidence": "THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE"}, {"category": "limitations", "tag": "liability", "evidence": "IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES"}], "removed_after_check": []}
+
+### Now classify this license
+<license>
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or
+distribute this software, either in source code form or as a compiled
+binary, for any purpose, commercial or non-commercial, and by any
+means.
+
+In jurisdictions that recognize copyright laws, the author or authors
+of this software dedicate any and all copyright interest in the
+software to the public domain. We make this dedication for the benefit
+of the public at large and to the detriment of our heirs and
+successors. We intend this dedication to be an overt act of
+relinquishment in perpetuity of all present and future rights to this
+software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <https://unlicense.org>
+</license>
+Output:

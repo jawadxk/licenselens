@@ -1,0 +1,84 @@
+document,tag,verbatim_in_document,evidence,support
+mit,permissions/commercial-use,1,"publish, distribute, sublicense, and/or sell copies of the Software",direct
+mit,permissions/modifications,1,"the rights to use, copy, modify, merge",direct
+mit,permissions/distribution,1,"publish, distribute, sublicense, and/or sell copies of the Software",direct
+mit,permissions/private-use,1,"to deal in the Software without restriction, including without limitation the rights to use, copy, modify",indirect
+mit,conditions/include-copyright,1,The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.,direct
+mit,limitations/warranty,1,"THE SOFTWARE IS PROVIDED ""AS IS"", WITHOUT WARRANTY OF ANY KIND",direct
+mit,limitations/liability,1,"IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY",direct
+bsd-3-clause,permissions/commercial-use,1,"Redistribution and use in source and binary forms, with or without modification, are permitted",indirect
+bsd-3-clause,permissions/modifications,1,"with or without modification, are permitted",direct
+bsd-3-clause,permissions/distribution,1,Redistribution and use in source and binary forms,direct
+bsd-3-clause,permissions/private-use,1,"Redistribution and use in source and binary forms, with or without modification, are permitted",indirect
+bsd-3-clause,conditions/include-copyright,1,"Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer",direct
+bsd-3-clause,limitations/warranty,1,"ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED",direct
+bsd-3-clause,limitations/liability,1,"IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES",direct
+apache-2.0,permissions/commercial-use,1,"patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work",indirect
+apache-2.0,permissions/modifications,1,"copyright license to reproduce, prepare Derivative Works of",direct
+apache-2.0,permissions/distribution,1,You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium,direct
+apache-2.0,permissions/patent-use,1,"each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license",direct
+apache-2.0,permissions/private-use,1,"copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work",indirect
+apache-2.0,conditions/include-copyright,1,You must give any other recipients of the Work or Derivative Works a copy of this License,direct
+apache-2.0,conditions/document-changes,1,You must cause any modified files to carry prominent notices stating that You changed the files,direct
+apache-2.0,limitations/trademark-use,1,"This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor",direct
+apache-2.0,limitations/warranty,1,"WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied",direct
+apache-2.0,limitations/liability,1,shall any Contributor be liable to You for damages,direct
+mpl-2.0,permissions/commercial-use,1,"under Patent Claims of such Contributor to make, use, sell, offer for sale, have made, import, and otherwise transfer",indirect
+mpl-2.0,permissions/modifications,1,"to use, reproduce, make available, modify, display, perform, distribute, and otherwise exploit its Contributions",direct
+mpl-2.0,permissions/distribution,1,"distribute, and otherwise exploit its Contributions",direct
+mpl-2.0,permissions/patent-use,1,"under Patent Claims of such Contributor to make, use, sell, offer for sale",direct
+mpl-2.0,permissions/private-use,1,"to use, reproduce, make available, modify",indirect
+mpl-2.0,conditions/include-copyright,1,You may not remove or alter the substance of any license notices (including copyright notices,direct
+mpl-2.0,conditions/disclose-source,1,such Covered Software must also be made available in Source Code Form,direct
+mpl-2.0,conditions/same-license--file,1,"All distribution of Covered Software in Source Code Form, including any Modifications that You create or to which You contribute, must be under the terms of this License",direct
+mpl-2.0,limitations/trademark-use,1,"This License does not grant any rights in the trademarks, service marks, or logos of any Contributor",direct
+mpl-2.0,limitations/warranty,1,"Covered Software is provided under this License on an ""as is"" basis, without warranty of any kind",direct
+mpl-2.0,limitations/liability,1,"be liable to You for any direct, indirect, special, incidental, or consequential damages of any character",direct
+gpl-3.0,permissions/commercial-use,1,You may charge any price or no price for each copy that you convey,direct
+gpl-3.0,permissions/modifications,1,"You may convey a work based on the Program, or the modifications to produce it from the Program",direct
+gpl-3.0,permissions/distribution,1,"You may convey verbatim copies of the Program's source code as you receive it, in any medium",direct
+gpl-3.0,permissions/patent-use,1,"Each contributor grants you a non-exclusive, worldwide, royalty-free patent license under the contributor's essential patent claims",direct
+gpl-3.0,permissions/private-use,1,"You may make, run and propagate covered works that you do not convey, without conditions",direct
+gpl-3.0,conditions/include-copyright,1,give all recipients a copy of this License along with the Program,direct
+gpl-3.0,conditions/document-changes,1,"The work must carry prominent notices stating that you modified it, and giving a relevant date",direct
+gpl-3.0,conditions/disclose-source,1,provided that you also convey the machine-readable Corresponding Source under the terms of this License,direct
+gpl-3.0,conditions/same-license,1,"You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy",direct
+gpl-3.0,limitations/warranty,1,"THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW",direct
+gpl-3.0,limitations/liability,1,"BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES",direct
+unlicense,permissions/commercial-use,1,"for any purpose, commercial or non-commercial",direct
+unlicense,permissions/modifications,1,"Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software",direct
+unlicense,permissions/distribution,1,"publish, use, compile, sell, or distribute this software",direct
+unlicense,permissions/private-use,1,"Anyone is free to copy, modify, publish, use",indirect
+unlicense,limitations/warranty,1,"THE SOFTWARE IS PROVIDED ""AS IS"", WITHOUT WARRANTY OF ANY KIND",direct
+unlicense,limitations/liability,1,"IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY",direct
+bsl-1.0,permissions/commercial-use,1,"to use, reproduce, display, distribute, execute, and transmit the Software",indirect
+bsl-1.0,permissions/modifications,1,to prepare derivative works of the Software,direct
+bsl-1.0,permissions/distribution,1,"to use, reproduce, display, distribute, execute, and transmit the Software",direct
+bsl-1.0,permissions/private-use,1,"to use, reproduce, display, distribute",indirect
+bsl-1.0,conditions/include-copyright--source,1,unless such copies or derivative works are solely in the form of machine-executable object code generated by a source language processor,direct
+bsl-1.0,limitations/warranty,1,"THE SOFTWARE IS PROVIDED ""AS IS"", WITHOUT WARRANTY OF ANY KIND",direct
+bsl-1.0,limitations/liability,1,IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY,direct
+zlib,permissions/commercial-use,1,"to use this software for any purpose, including commercial applications",direct
+zlib,permissions/modifications,1,to alter it and redistribute it freely,direct
+zlib,permissions/distribution,1,to alter it and redistribute it freely,direct
+zlib,permissions/private-use,1,Permission is granted to anyone to use this software for any purpose,indirect
+zlib,conditions/include-copyright--source,1,This notice may not be removed or altered from any source distribution.,direct
+zlib,conditions/document-changes,1,Altered source versions must be plainly marked as such,direct
+zlib,limitations/warranty,1,"This software is provided 'as-is', without any express or implied warranty.",direct
+zlib,limitations/liability,1,In no event will the authors be held liable for any damages arising from the use of this software.,direct
+mit-modified,permissions/modifications,1,"including the rights to use, copy, modify, merge",direct
+mit-modified,permissions/distribution,1,"publish, distribute, and/or sublicense copies of the Software",direct
+mit-modified,permissions/private-use,1,"to deal in the Software for non-commercial purposes only, including the rights to use, copy, modify",indirect
+mit-modified,conditions/include-copyright,1,The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.,direct
+mit-modified,limitations/warranty,1,"THE SOFTWARE IS PROVIDED ""AS IS"", WITHOUT WARRANTY OF ANY KIND",direct
+mit-modified,limitations/liability,1,"IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY",direct
+zlib-modified,permissions/commercial-use,1,"to use this software for any purpose, including commercial applications",direct
+zlib-modified,permissions/modifications,1,to alter it and redistribute it freely,direct
+zlib-modified,permissions/distribution,1,to alter it and redistribute it freely,direct
+zlib-modified,permissions/private-use,1,Permission is granted to anyone to use this software for any purpose,indirect
+zlib-modified,conditions/include-copyright--source,1,This notice may not be removed or altered from any source distribution.,direct
+zlib-modified,conditions/document-changes,1,Altered source versions must be plainly marked as such,direct
+zlib-modified,conditions/disclose-source,1,you must make its complete source code available to all recipients,direct
+zlib-modified,conditions/same-license,1,license it under these same terms,direct
+zlib-modified,limitations/warranty,1,"This software is provided 'as-is', without any express or implied warranty.",direct
+zlib-modified,limitations/liability,1,In no event will the authors be held liable for any damages arising from the use of this software.,direct
